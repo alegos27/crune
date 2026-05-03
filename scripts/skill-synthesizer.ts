@@ -222,7 +222,7 @@ export function buildSynthesisPrompt(body: SynthesisRequest): string {
     `   - **Guidelines**: "Why"-based rules (not bare MUST/NEVER). Each guideline explains reasoning.`,
     `4. Include concrete examples drawn from the representative prompts above.`,
     `5. Focus on the ESSENCE of what makes this workflow distinct and reusable. Progressive disclosure: keep body scannable.`,
-    `6. Write the body in Japanese. Skill names, tool names, technical terms, and proper nouns should remain in English.`,
+    `6. Write the body in the same language as the user's prompts in the cluster (default: English; if a majority of session prompts are in Italian, write in Italian). Skill names, tool names, technical terms, and proper nouns should remain in English.`,
     `7. Output ONLY the markdown content. No code fences wrapping the output, no explanations before or after.`,
   ];
 
